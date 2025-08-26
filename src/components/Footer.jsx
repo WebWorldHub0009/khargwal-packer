@@ -19,7 +19,7 @@ import { Link } from "react-router-dom";
 import VisitorCounter from "./VisitorCounter";
 import Translator from "./Translator";
 import bg from "../assets/images/home/kfoot1.jpg";
-// import logo from "../assets/images/kargwal-logo.png"; 
+import logo from "../assets/kpmlogo.png"; 
 
 const services = [
   { name: "Warehousing Service", icon: <FaWarehouse className="text-red-800 mr-2" />, link: "/services/warehousing" },
@@ -52,7 +52,7 @@ export default function Footer() {
         
         {/* About */}
         <div className="flex flex-col space-y-3">
-          <img src={""} alt="Kargwal Packers and Movers Logo" className="w-44 mb-6" />
+          <img src={logo} alt="Kargwal Packers and Movers Logo" className="w-44 mb-6" />
           <h4 className="font-[Poppins] font-bold text-4xl text-red-800 mb-4">
             Kargwal Packers & Movers
           </h4>

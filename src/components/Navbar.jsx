@@ -13,7 +13,7 @@ import {
   FaPhoneSquareAlt,
   FaCertificate,
 } from "react-icons/fa";
-// import logo from "../assets/elogo.png";
+import logo from "../assets/kpmlogo.png";
 
 const Navbar = () => {
   const [searchOpen, setSearchOpen] = useState(false);
@@ -68,7 +68,7 @@ const Navbar = () => {
       <nav className="bg-white px-4 md:px-12 lg:px-20 py-3 flex justify-between items-center relative">
         {/* Logo */}
         <Link to="/" className="flex items-center">
-          <img src={""} alt="Emco Power Logo" className="h-10 md:h-12" />
+          <img src={logo} alt="Emco Power Logo" className="h-14 md:h-14 w-40" />
         </Link>
 
         {/* Desktop Nav */}
