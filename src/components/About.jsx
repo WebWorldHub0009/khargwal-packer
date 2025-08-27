@@ -1,6 +1,6 @@
 import React from "react";
-import leftImg from "../assets/images/home/a1.avif";  // big background image (left)
-import rightImg from "../assets/images/home/a2.jpg"; // small inset image (right)
+import leftImg from "../assets/images/home/a1.avif";  
+import rightImg from "../assets/images/home/a2.jpg"; 
 import { Link } from "react-router-dom";
 
 export default function AboutSection() {
